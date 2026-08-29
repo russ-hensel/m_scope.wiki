@@ -9,7 +9,7 @@ up with a calibrated slide or object of know size.
 * View picture in the overlay/measure tab.
 * Open the reticle file that you want to use.
 * Use the scale widget to adjust the reticle to properly measure the calibration object.
-* Record the setup.  This microscope/eyepeice.../reticle file is now ready to measure any in focus picture including saved file of know setup.
+* Record the setup.  This microscope/eyepiece.../reticle file is now ready to measure any in focus picture including saved file of know setup.
 
 
 
